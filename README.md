@@ -2,7 +2,7 @@
 This is a library management system API Backend for the management of users and books.
 
 # Routes and the Endpoints
- ##/users
+ ## /users
 >> GET : Get all the list of the users in the system
 >> POST : Create / Register new user in the system
 
