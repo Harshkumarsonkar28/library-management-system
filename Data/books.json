@@ -1,28 +1,37 @@
 {
-    "books": [
-      {
-        "id": "1",
-        "name": "The Hobbit",
-        "author": "J.R.R. Tolkien",
-        "genre": "Fantasy",
-        "price": "12.99",
-        "publisher": "Houghton Mifflin"
-      },
-      {
-        "id": "2",
-        "name": "The Land Before Time",
-        "author": "Alan Moore",
-        "genre": "Fantasy",
-        "price": "12.99",
-        "publisher": "Houghton Mifflin"
-      },
-      {
-        "id": "3",
-        "name": "The Land Before Time",
-        "author": "Alan Moore",
-        "genre": "Fantasy",
-        "price": "12.99",
-        "publisher": "Houghton Mifflin"
-      }
-    ]
-  }
+  "books": [
+    {
+      "id": "1",
+      "name": "The Hobbit",
+      "author": "J.R.R. Tolkien",
+      "genre": "Fantasy",
+      "price": "12.99",
+      "publisher": "Houghton Mifflin",
+      "issuedBy": "John",
+      "issuedDate": "04/01/2022",
+      "returnDate": "05/01/2022"
+    },
+    {
+      "id": "2",
+      "name": "The Land Before Time",
+      "author": "Alan Moore",
+      "genre": "Fantasy",
+      "price": "12.99",
+      "publisher": "Houghton Mifflin",
+      "issuedBy": "Harsh",
+      "issuedDate": "01/07/2021",
+      "returnDate": "01/10/2021"
+    },
+    {
+      "id": "3",
+      "name": "The Land Before Time",
+      "author": "Alan Moore",
+      "genre": "Fantasy",
+      "price": "12.99",
+      "publisher": "Houghton Mifflin",
+      "issuedBy": "Jane",
+      "issuedDate": "01/07/2021",
+      "returnDate": "01/10/2021"
+    }
+  ]
+}
